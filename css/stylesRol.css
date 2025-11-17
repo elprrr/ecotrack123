@@ -1,0 +1,65 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background: #F5F5F0;
+}
+
+.navbar {
+    background: #AED581;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 35px;
+}
+
+.container {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.container h2 {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.card-container {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    }
+
+.card {
+    background: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 70px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin: 10px 0;
+    font-weight: 600;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 16px rgba(0,0,0,0.15);
+}

@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8faf5;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Encabezado */
+header {
+    background-color: #aed581;
+    padding: 10px 20px;
+    text-align: left;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 30px;
+    height: 30px;
+}
+
+/* Contenido principal */
+.mensaje-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+
+.icono {
+    width: 120px;
+    height: 120px;
+    background-color: #a5d6a7;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.check {
+    font-size: 50px;
+    color: white;
+}
+
+h2 {
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+p {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Caja de mensaje */
+.mensaje-box {
+    background-color: #f0f0f0;
+    border-radius: 8px;
+    padding: 15px 25px;
+    width: 300px;
+    text-align: left;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.detalle {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Botón */
+.boton {
+    background-color: #aed581;
+    color: black;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #9ccc65;
+}

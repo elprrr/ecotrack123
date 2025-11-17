@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ecotrack - Iniciar campaña</title>
+    <link rel="stylesheet" href="css/stylesCampania.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+    rel="stylesheet"/>
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+    <div class="logo">
+        <img
+        src="img/Ecotrack.png"
+        alt="Logo Ecotrack"
+        />
+        <h1>Ecotrack</h1>
+    </div>
+    <nav>
+        <a href="index.html">Inicio</a>
+    </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main-content">
+    <section class="form-section">
+        <h2>Escribe un mensaje</h2>
+        <textarea
+        maxlength="500"
+        placeholder="Ejemplo: Jornada de limpieza este sábado 10 am en el parque central. ¡Únete!"
+        ></textarea>
+        <p class="char-count">0 / 500 caracteres</p>
+
+        <h2>Imagen (opcional)</h2>
+        <div class="image-upload">
+        <label for="image-input">
+            <img
+            src="https://cdn-icons-png.flaticon.com/512/685/685686.png"
+            alt="Agregar imagen"
+            />
+            <p>Agregar imagen</p>
+        </label>
+        <input type="file" id="image-input" accept="image/*" hidden />
+        </div>
+
+        <button type="submit" class="send-btn">
+        <a href="msjPublicadoCampania.html" class="send-btn">
+            <img
+        src="https://cdn-icons-png.flaticon.com/512/545/545682.png"
+        alt="icono enviar"
+            />
+    Enviar mensaje
+</a>
+        </button>
+    </section>
+    </main>
+</body>
+</html>

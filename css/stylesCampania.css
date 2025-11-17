@@ -1,0 +1,117 @@
+/* Fuente y colores base */
+body {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    background-color: #f5f5f0;
+    color: #1c1c1c;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #aed581;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 50px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 30px;
+    height: 30px;
+}
+
+.logo h1 {
+    font-size: 22px;
+    margin: 0;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+/* Contenido principal */
+.main-content {
+    padding: 40px 100px;
+}
+
+.form-section h2 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    height: 120px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    resize: none;
+    background-color: #f7f7f7;
+}
+
+.char-count {
+    font-size: 12px;
+    color: #666;
+    margin-top: 5px;
+    margin-bottom: 25px;
+}
+
+/* Sección de imagen */
+.image-upload {
+    border: 1.5px dashed #bbb;
+    border-radius: 10px;
+    padding: 40px;
+    text-align: center;
+    background-color: #f7f7f7;
+    margin-bottom: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.image-upload:hover {
+    border-color: #8cbf62;
+}
+
+.image-upload img {
+    width: 40px;
+    opacity: 0.7;
+}
+
+.image-upload p {
+    color: #555;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+/* Botón */
+.send-btn {
+    background-color: #aed581;
+    color: #000;
+    border: none;
+    padding: 10px 25px;
+    font-weight: 500;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.send-btn img {
+    width: 16px;
+}
+
+.send-btn:hover {
+    background-color: #9ccc65;
+}

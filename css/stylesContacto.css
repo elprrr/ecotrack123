@@ -1,0 +1,119 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #F5F5F0;
+    color: #000;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #AED581;
+    display: flex;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 35px;
+    height: 35px;
+}
+
+/* Contenedor principal */
+.contacto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.formulario {
+    text-align: center;
+    background-color: #F5F5F0;
+    padding: 20px;
+    border-radius: 10px;
+    width: 400px;
+}
+
+/* Títulos */
+.formulario h2 {
+    font-weight: 600;
+}
+
+.soporte h3 {
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.soporte img {
+    width: 80px;
+    background-color: #FFB300;
+    border-radius: 50%;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+/* Formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+input, textarea {
+    background-color: #BDBDBD;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    margin-top: 5px;
+    outline: none;
+}
+
+/* Botón */
+button {
+    margin-top: 20px;
+    background-color: #AED581;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    width: 100%;
+    box-shadow: 2px 2px 5px #ccc;
+}
+
+button:hover {
+    background-color: #9CCC65;
+}
+
+/* Chat y WhatsApp */
+.chat {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.whatsapp {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.whatsapp img {
+    width: 20px;
+}
+
+.whatsapp span {
+    font-size: 14px;
+}

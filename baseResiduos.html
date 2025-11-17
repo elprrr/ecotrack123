@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecotrack - Datos de residuos</title>
+<link rel="stylesheet" href="css/stylesBaseResiduos.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Navbar -->
+<header class="navbar">
+    <div class="logo">
+        <img src="img/Ecotrack.png" alt="Logo Ecotrack">
+        <h1>Ecotrack</h1>
+    </div>
+    <nav>
+        <a href="index.html">Inicio</a>
+    </nav>
+</header>
+
+<!-- Contenido principal -->
+<main class="content">
+    <h2>Datos de residuos</h2>
+
+    <section class="info-section">
+        <div class="info-box">
+            <p>📍 Distrito: XXXXXXXXX</p>
+            <p>📅 Actualizado: XX/XXXX/XX</p>
+        </div>
+    </section>
+
+    <section class="data-section">
+        <div class="chart-box">
+            <h3>Distribución por tipo</h3>
+            <img src="img/Grafico circular.png" alt="Gráfico circular" class="placeholder-img">
+            <ul>
+                <li>Orgánico</li>
+                <li>Reciclable</li>
+                <li>Inorgánico</li>
+            </ul>
+        </div>
+
+        <div class="filters">
+            <h3>Tipo de residuo</h3>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="residuo" value="organico"> ♻ Orgánico</label>
+                <label><input type="checkbox" name="residuo" value="reciclable"> 🪙 Reciclable</label>
+                <label><input type="checkbox" name="residuo" value="inorganico"> 🗑 Inorgánico</label>
+            </div>
+        </div>
+
+        <div class="chart-box">
+            <h3>Toneladas recolectadas</h3>
+            <img src="img/Grafico Lineales.jpg " alt="Gráfico de líneas" class="placeholder-img">
+            <p class="subtext">Últimos XX meses</p>
+        </div>
+    </section>
+
+    <hr>
+
+    <section class="actions">
+        <div class="actions-header">
+            <h2>Acciones</h2>
+            <div class="buttons">
+                <a href="msjDatosDescargados.html" class="btn">
+                    <img src="https://cdn-icons-png.flaticon.com/512/724/724933.png" alt=""> Descargar PDF
+                </a>
+                <a href="msjDatosCompartidos.html" class="btn">
+                    <img src="https://cdn-icons-png.flaticon.com/512/739/739257.png" alt=""> Compartir con correo
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+</body>
+</html>

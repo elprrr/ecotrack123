@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    background: #F5F5F0;
+    font-family: 'Poppins', sans-serif;
+    }
+
+    /* NAVBAR */
+    .navbar {
+    background: #AED581;
+    padding: 15px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    }
+
+    .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    }
+
+    .logo img {
+    width: 35px;
+    }
+
+    /* HEADER BUTTON */
+    .back-btn {
+    background: none;
+    border: 1px solid #555;
+    border-radius: 6px;
+    padding: 6px 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: 40px;
+    margin-top: 20px;
+    }
+
+    /* CONTENT */
+    .content {
+    padding: 40px 60px;
+    text-align: center;
+    }
+
+    h2 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    }
+
+    /* GRID OPCIONES */
+    .options-grid {
+    display: grid;
+    gap: 30px;
+    grid-template-columns: repeat(3, 1fr);
+    justify-content: center;
+    margin-bottom: 20px;
+    }
+
+    .option-card {
+    background: #AED581;
+    padding: 35px 20px;
+    border-radius: 14px;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+    }
+
+    .option-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+
+    .option-card img {
+    width: 50px;
+    margin-bottom: 15px;
+    }
+
+    .option-card p {
+    font-weight: 500;
+    }
+
+    /* BOTÓN */
+    .btn {
+    background: #AED581;
+    padding: 10px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+    display: inline-block;
+    margin-top: 10px;
+    }
+
+    .btn:hover {
+    background: #9CCC65;
+    }
+
+    /* CUPÓN - QR */
+    .coupon-box {
+    background: white;
+    width: 330px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+    }
+
+    .coupon-box img {
+    width: 120px;
+    margin-bottom: 10px;
+    }
+
+    .coupon-box h3 {
+    font-size: 16px;
+    margin-top: 5px;
+    }
+
+    .copy-code {
+    font-size: 13px;
+    color: #6c6c6c;
+    cursor: pointer;
+    margin-bottom: 20px;
+    }
+
+    .coupon-box ul {
+    text-align: left;
+    font-size: 14px;
+    margin: 20px auto;
+    width: 80%;
+    color: #333;
+    }
+
+    .coupon-valid {
+    font-size: 14px;
+    margin-top: 20px;
+    }
+
+    /* MENSAJES */
+    .problem {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #0071ff;
+    cursor: pointer;
+    }
+
+    .main-btn {
+    margin-top: 25px;
+    background: #AED581;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}

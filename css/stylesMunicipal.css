@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    background: #F5F5F0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+    background: #AED581;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 35px;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.content {
+    padding: 40px 60px;
+}
+
+.content h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.stats {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.stat-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.stat-box p {
+    font-size: 26px;
+    font-weight: 600;
+    margin: 10px 0 0;
+}
+
+.section-title {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.report-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.report-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.report-card button {
+    margin-top: 10px;
+    background: #AED581;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.report-card button:hover {
+    background: #9CCC65;
+}

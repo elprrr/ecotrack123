@@ -1,0 +1,79 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f5f6f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.formulario {
+    max-width: 380px;
+    text-align: left;
+}
+
+.formulario h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.formulario p {
+    margin-bottom: 25px;
+    color: #333;
+    line-height: 1.5;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+label {
+    margin: 10px 0 20px;
+    font-size: 14px;
+}
+
+button {
+    background-color: #AED581;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.texto {
+    margin-top: 15px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.texto a {
+    color: #388E3C;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.imagen img {
+    width: 500px;
+    max-width: 100%;
+}
